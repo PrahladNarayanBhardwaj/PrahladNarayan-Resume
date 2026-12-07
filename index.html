@@ -2,546 +2,267 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Prahlad Narayan Bhardwaj — Data Analyst</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Prahlad Narayan Bhardwaj, Data Analyst</title>
+  <meta name="description" content="Data analyst in Pittsburgh with more than three years of experience in SQL, Python, Tableau and Power BI. Open to analyst roles and research assistant work." />
+  <meta property="og:title" content="Prahlad Narayan Bhardwaj, Data Analyst" />
+  <meta property="og:description" content="Data analyst in Pittsburgh. SQL, Python, Tableau, Power BI. Open to analyst roles and research assistant work." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://prahladnarayanbhardwaj.github.io/PrahladNarayan-Resume/" />
+  <meta property="og:image" content="https://prahladnarayanbhardwaj.github.io/PrahladNarayan-Resume/images/prahlad.jpg" />
+  <meta name="theme-color" content="#F6F8FB" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231B2333'/%3E%3Crect x='6' y='18' width='5' height='8' fill='%23F28E2B'/%3E%3Crect x='13.5' y='11' width='5' height='15' fill='%2376B7B2'/%3E%3Crect x='21' y='6' width='5' height='20' fill='%234E79A7'/%3E%3C/svg%3E" />
+  <link rel="preload" href="fonts/archivo-variable.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+  <a class="skip" href="#work">Skip to my work history</a>
 
-  <!-- NAV -->
-  <nav id="nav">
-    <div class="nav-inner">
-      <a href="#hero" class="nav-logo">PRB<span class="logo-dot">.</span></a>
-      <ul class="nav-links">
-        <li><a href="#about">About</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#experience">Experience</a></li>
-        <li><a href="#education">Education</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-      <button class="burger" id="burger"><span></span><span></span><span></span></button>
+  <header class="site-head">
+    <div class="wrap head-row">
+      <a class="brand" href="#top">Prahlad Narayan Bhardwaj</a>
+      <nav aria-label="Sections">
+        <a href="#work">Work</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
     </div>
-    <div class="nav-mobile" id="nav-mobile">
-      <a href="#about">About</a>
-      <a href="#projects">Projects</a>
-      <a href="#experience">Experience</a>
-      <a href="#education">Education</a>
-      <a href="#contact">Contact</a>
-    </div>
-  </nav>
+  </header>
 
-  <!-- HERO -->
-  <section id="hero">
-    <div class="hero-bg">
-      <div class="grid-overlay"></div>
-      <div class="glow glow-1"></div>
-      <div class="glow glow-2"></div>
-    </div>
-
-    <div class="hero-inner">
-      <div class="hero-left">
-        <div class="hero-badge">
-          <span class="badge-dot"></span>
-          Available for opportunities · United States
-        </div>
-        <h1 class="hero-title">
-          Data is my<br/>
-          <span class="title-outline">medium.</span><br/>
-          Insights are<br/>
-          my <span class="title-accent">output.</span>
-        </h1>
-        <p class="hero-bio">
-          MS Business Analytics · Simon Business School<br/>
-          Predictive Modeling · NLP · Business Intelligence
-        </p>
-        <div class="hero-actions">
-          <a href="#projects" class="btn-primary">View Work</a>
-          <a href="#contact" class="btn-outline">Let's talk →</a>
-        </div>
-        <div class="hero-socials">
-          <a href="https://www.linkedin.com/in/prahladn/" target="_blank">
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
-          </a>
-          <a href="https://github.com/PrahladNarayanBhardwaj" target="_blank">
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
-          </a>
-          <a href="mailto:prahlad.narayan77@gmail.com">
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
-          </a>
-        </div>
-      </div>
-
-      <div class="hero-right">
-        <div class="photo-wrap">
-          <img src="images/Headshot.jpg" alt="Prahlad Narayan Bhardwaj" />
-          <div class="photo-ring"></div>
-        </div>
-        <div class="hero-ticker">
-          <div class="ticker-track">
-            <span>Python</span><span>·</span>
-            <span>SQL</span><span>·</span>
-            <span>Tableau</span><span>·</span>
-            <span>Machine Learning</span><span>·</span>
-            <span>NLP</span><span>·</span>
-            <span>R</span><span>·</span>
-            <span>Power BI</span><span>·</span>
-            <span>Data Analytics</span><span>·</span>
-            <span>Python</span><span>·</span>
-            <span>SQL</span><span>·</span>
-            <span>Tableau</span><span>·</span>
-            <span>Machine Learning</span><span>·</span>
-            <span>NLP</span><span>·</span>
-            <span>R</span><span>·</span>
-            <span>Power BI</span><span>·</span>
-            <span>Data Analytics</span><span>·</span>
+  <main id="top">
+    <section class="hero wrap">
+      <div class="intro">
+        <picture>
+          <source srcset="images/prahlad.webp" type="image/webp" />
+          <img class="portrait" src="images/prahlad.jpg" width="180" height="178" alt="Prahlad Narayan Bhardwaj" />
+        </picture>
+        <div class="intro-text">
+          <h1>Prahlad Narayan Bhardwaj</h1>
+          <p class="lede">I'm a data analyst in Pittsburgh. For more than three years I've built the reports, dashboards and models that teams at an airline, a software company and a nonprofit use to make decisions.</p>
+          <p class="seeking">Open to data analyst, product analyst and BI analyst roles, and to research assistant work with faculty.</p>
+          <div class="actions">
+            <a class="btn" href="mailto:prahlad.narayan77@gmail.com">Email me</a>
+            <a class="link" href="https://www.linkedin.com/in/prahladn/" rel="noopener" target="_blank">LinkedIn</a>
+            <a class="link" href="https://github.com/PrahladNarayanBhardwaj" rel="noopener" target="_blank">GitHub</a>
           </div>
         </div>
       </div>
-    </div>
 
-    <canvas id="scatter-canvas"></canvas>
-
-    <div class="scroll-cue" id="scroll-cue">
-      <span class="mono">scroll</span>
-      <div class="scroll-bar"></div>
-    </div>
-  </section>
-
-  <!-- MARQUEE STRIP -->
-  <div class="marquee-strip">
-    <div class="marquee-track">
-      <span>Predictive Modeling</span><span class="sep">✦</span>
-      <span>K-Fold Cross Validation</span><span class="sep">✦</span>
-      <span>TF-IDF & NLP</span><span class="sep">✦</span>
-      <span>Tableau Dashboards</span><span class="sep">✦</span>
-      <span>Customer Segmentation</span><span class="sep">✦</span>
-      <span>Web Scraping</span><span class="sep">✦</span>
-      <span>Network Analysis</span><span class="sep">✦</span>
-      <span>SQL & MySQL</span><span class="sep">✦</span>
-      <span>scikit-learn</span><span class="sep">✦</span>
-      <span>Business Intelligence</span><span class="sep">✦</span>
-      <span>Predictive Modeling</span><span class="sep">✦</span>
-      <span>K-Fold Cross Validation</span><span class="sep">✦</span>
-      <span>TF-IDF & NLP</span><span class="sep">✦</span>
-      <span>Tableau Dashboards</span><span class="sep">✦</span>
-      <span>Customer Segmentation</span><span class="sep">✦</span>
-      <span>Web Scraping</span><span class="sep">✦</span>
-      <span>Network Analysis</span><span class="sep">✦</span>
-      <span>SQL & MySQL</span><span class="sep">✦</span>
-      <span>scikit-learn</span><span class="sep">✦</span>
-      <span>Business Intelligence</span><span class="sep">✦</span>
-    </div>
-  </div>
-
-  <!-- ABOUT -->
-  <section id="about">
-    <div class="container">
-      <div class="about-grid">
-        <div class="about-left reveal">
-          <p class="label">About</p>
-          <h2>Analytics is where <em>numbers</em> meet <em>narrative.</em></h2>
-          <p class="body-text">I'm Prahlad — a data analyst and MS Business Analytics student at Simon Business School, University of Rochester. Before grad school, I spent 3 years in industry turning messy operational data into decisions that moved the needle at IndiGo Airlines and KREATIO Software.</p>
-          <p class="body-text">I believe the best analytics work isn't just technically rigorous — it tells a story that makes people act.</p>
-          <a href="mailto:prahlad.narayan77@gmail.com" class="btn-primary">Get in touch</a>
+      <figure class="timeline">
+        <figcaption>Where I've worked and studied since 2018. Select a bar to jump to that part of the page.<span class="swipe"> Swipe to see earlier years.</span></figcaption>
+        <div class="chart-scroll" tabindex="0" aria-label="Career timeline, scrolls sideways on small screens">
+          <svg class="gantt" viewBox="0 0 1000 268" role="img" aria-labelledby="gantt-title gantt-desc">
+          <title id="gantt-title">Where I have worked and studied since 2018</title>
+          <desc id="gantt-desc">Timeline chart. Work: KREATIO Software Nov 2020 to Jun 2022, IndiGo Jul 2022 to May 2024, YourPassion1st Feb 2026 to present. Study: BBA Aug 2018 to Jul 2021, MS Business Analytics Jul 2024 to Dec 2025. Projects and roles: EDI Coalition VP Nov 2024 to May 2025, USC Builds capstone Aug to Dec 2025.</desc>
+          <g class="grid">
+          <line x1="128.0" y1="18" x2="128.0" y2="236"/>
+          <line x1="223.1" y1="18" x2="223.1" y2="236"/>
+          <line x1="318.2" y1="18" x2="318.2" y2="236"/>
+          <line x1="413.3" y1="18" x2="413.3" y2="236"/>
+          <line x1="508.4" y1="18" x2="508.4" y2="236"/>
+          <line x1="603.6" y1="18" x2="603.6" y2="236"/>
+          <line x1="698.7" y1="18" x2="698.7" y2="236"/>
+          <line x1="793.8" y1="18" x2="793.8" y2="236"/>
+          <line x1="888.9" y1="18" x2="888.9" y2="236"/>
+          <line x1="984.0" y1="18" x2="984.0" y2="236"/>
+          </g>
+          <line class="axis" x1="128" y1="236" x2="984" y2="236"/>
+          <g class="years">
+          <text x="175.6" y="258" text-anchor="middle">2018</text>
+          <text x="270.7" y="258" text-anchor="middle">2019</text>
+          <text x="365.8" y="258" text-anchor="middle">2020</text>
+          <text x="460.9" y="258" text-anchor="middle">2021</text>
+          <text x="556.0" y="258" text-anchor="middle">2022</text>
+          <text x="651.1" y="258" text-anchor="middle">2023</text>
+          <text x="746.2" y="258" text-anchor="middle">2024</text>
+          <text x="841.3" y="258" text-anchor="middle">2025</text>
+          <text x="936.4" y="258" text-anchor="middle">2026</text>
+          </g>
+          <g class="lanes">
+          <text x="0" y="54.0">Work</text>
+          <text x="0" y="126.0">Study</text>
+          <text x="0" y="198.0">Projects &amp; roles</text>
+          </g>
+          <a class="bar s-study" href="#education" style="--d:120ms" aria-label="BBA, University of Kerala, Aug 2018 to Jul 2021"><title>BBA, University of Kerala, Aug 2018 to Jul 2021</title><rect x="183.5" y="108" width="283.3" height="26" rx="3"/><text class="in" x="192.5" y="126.0" text-anchor="start">BBA, University of Kerala</text></a>
+          <a class="bar s-work" href="#kreatio" style="--d:260ms" aria-label="KREATIO Software, data analyst, Nov 2020 to Jun 2022"><title>KREATIO Software, data analyst, Nov 2020 to Jun 2022</title><rect x="397.5" y="36" width="156.5" height="26" rx="3"/><text class="in" x="406.5" y="54.0" text-anchor="start">KREATIO Software</text></a>
+          <a class="bar s-work" href="#indigo" style="--d:400ms" aria-label="IndiGo, Jul 2022 to May 2024"><title>IndiGo, Jul 2022 to May 2024</title><rect x="556.0" y="36" width="180.3" height="26" rx="3"/><text class="in" x="565.0" y="54.0" text-anchor="start">IndiGo</text></a>
+          <a class="bar s-study" href="#education" style="--d:540ms" aria-label="MS Business Analytics, Simon Business School, Jul 2024 to Dec 2025"><title>MS Business Analytics, Simon Business School, Jul 2024 to Dec 2025</title><rect x="746.2" y="108" width="140.7" height="26" rx="3"/><text class="in" x="755.2" y="126.0" text-anchor="start">MS Business Analytics</text></a>
+          <a class="bar s-proj" href="#education" style="--d:680ms" aria-label="Vice President, EDI Coalition, Simon Business School, Nov 2024 to May 2025"><title>Vice President, EDI Coalition, Simon Business School, Nov 2024 to May 2025</title><rect x="777.9" y="180" width="53.5" height="26" rx="3"/><text class="out" x="777.9" y="172.0" text-anchor="start">EDI Coalition VP</text></a>
+          <a class="bar s-proj" href="#usc-builds" style="--d:820ms" aria-label="USC Builds capstone project, Aug 2025 to Dec 2025"><title>USC Builds capstone project, Aug 2025 to Dec 2025</title><rect x="849.3" y="180" width="37.6" height="26" rx="3"/><text class="out" x="849.3" y="224.0" text-anchor="start">USC Builds capstone</text></a>
+          <a class="bar s-work" href="#yp1st" style="--d:960ms" aria-label="YourPassion1st, Feb 2026 to present"><title>YourPassion1st, Feb 2026 to present</title><rect x="896.8" y="36" width="85.2" height="26" rx="3"/><text class="out" x="982.0" y="28.0" text-anchor="end">YourPassion1st</text></a>
+          </svg>
         </div>
-        <div class="about-right reveal">
-          <div class="stats-grid">
-            <div class="stat-card">
-              <span class="stat-num" data-target="3">0</span><span class="stat-unit">yrs</span>
-              <p>Industry Experience</p>
-            </div>
-            <div class="stat-card">
-              <span class="stat-num" data-target="19785">0</span><span class="stat-unit">+</span>
-              <p>Records Modeled</p>
-            </div>
-            <div class="stat-card">
-              <span class="stat-num" data-target="30">0</span><span class="stat-unit">%</span>
-              <p>Revenue Increase Led</p>
-            </div>
-            <div class="stat-card">
-              <span class="stat-num" data-target="25">0</span><span class="stat-unit">%</span>
-              <p>Ops Efficiency Gain</p>
-            </div>
-          </div>
-          <div class="skills-wrap">
-            <span class="skill-tag">Python</span>
-            <span class="skill-tag">R</span>
-            <span class="skill-tag">SQL</span>
-            <span class="skill-tag">Tableau</span>
-            <span class="skill-tag">Power BI</span>
-            <span class="skill-tag">scikit-learn</span>
-            <span class="skill-tag">pandas</span>
-            <span class="skill-tag">NLTK</span>
-            <span class="skill-tag">Scrapy</span>
-            <span class="skill-tag">NetworkX</span>
-            <span class="skill-tag">MySQL</span>
-            <span class="skill-tag">PySpark</span>
-          </div>
+      </figure>
+    </section>
+
+    <section id="work" class="section wrap">
+      <h2 class="key key-work">Work</h2>
+
+      <article class="entry" id="yp1st">
+        <p class="when">Feb 2026 – present</p>
+        <div class="what">
+          <h3>Project Data Analyst, YourPassion1st</h3>
+          <p class="where">Remote, for a Chicago nonprofit</p>
+          <p>I help a nonprofit that runs mentorship programs for high school students make sense of its program data. I share the results with the CEO and the Advisory Board.</p>
+          <ul>
+            <li>Set up a reporting framework in SQL and Tableau that tracks participant outcomes across 9 areas.</li>
+            <li>Automated the quarterly reports and PII removal in Python for 3 survey datasets. It now takes under <b class="n">60 minutes</b>, and staff without a technical background can run it themselves.</li>
+            <li>Found that only <b class="n">8%</b> of participants could be matched between the entry and exit surveys, and suggested a Salesforce and Typeform integration that could recover <b class="n">10 to 20%</b> more matches.</li>
+          </ul>
         </div>
-      </div>
-    </div>
-  </section>
+      </article>
 
-  <!-- PROJECTS -->
-  <section id="projects">
-    <div class="container">
-      <div class="section-head reveal">
-        <p class="label">Selected Work</p>
-        <h2>Projects</h2>
-      </div>
-      <div class="projects-list">
+      <article class="entry" id="usc-builds">
+        <p class="when">Aug – Dec 2025</p>
+        <div class="what">
+          <h3>Data Analyst, USC Builds</h3>
+          <p class="where">Graduate capstone consulting project at Simon Business School, Rochester, NY</p>
+          <p>A procurement and inventory project. I did most of the analysis and built the final dashboard.</p>
+          <ul>
+            <li>Used Pareto analysis on <b class="n">$10.8M</b> of excess inventory. 11 items made up <b class="n">80%</b> of it ($8.6M), and 3 vendors carried <b class="n">66%</b> of the risk.</li>
+            <li>Built a cost-benefit model in SQL that compared bulk-buy savings with storage costs. Only Metal Framing came out positive (<b class="n">+$79.7K</b>), so Board and Insulation were taken off the pre-buy list.</li>
+          </ul>
+        </div>
+      </article>
 
-        <a class="project-row reveal" href="https://github.com/PrahladNarayanBhardwaj/customer-revenue-analytics-mysql-tableau" target="_blank">
-          <div class="project-info">
-            <div class="project-num mono">01</div>
-            <div class="project-text">
-              <h3>Customer & Revenue Analytics</h3>
-              <p>End-to-end analytics on 16,000+ customer records from the Sakila DVD rental database. Customer segmentation, genre revenue analysis, and demand forecasting via Tableau.</p>
-              <div class="project-tags-row">
-                <span>MySQL</span><span>Tableau</span><span>SQL</span>
-              </div>
-            </div>
-            <div class="project-arrow">→</div>
-          </div>
-          <div class="project-img-wrap">
-            <img src="https://raw.githubusercontent.com/PrahladNarayanBhardwaj/customer-revenue-analytics-mysql-tableau/main/Project%20Dashboard.png" alt="Customer Revenue Analytics Dashboard" loading="lazy" />
-            <div class="img-overlay">
-              <span>View Project ↗</span>
-            </div>
-          </div>
+      <article class="entry" id="indigo">
+        <p class="when">Jul 2022 – May 2024</p>
+        <div class="what">
+          <h3>Data Analyst, Growth and Operations Analytics, IndiGo</h3>
+          <p class="where">InterGlobe Aviation, Bengaluru, India</p>
+          <p>I worked with the pricing, revenue management and HR teams at one of Asia's largest airlines.</p>
+          <ul>
+            <li>Built SQL reports and self-service BI dashboards that 5 business units used daily. Ad-hoc report requests dropped by <b class="n">65%</b>.</li>
+            <li>Worked with <b class="n">10M+</b> rows of booking data to find customer patterns that fed into pricing and route decisions.</li>
+            <li>Built KPI tracking across the customer journey from several data sources. The executive reports from it supported a <b class="n">15%</b> lift in conversion.</li>
+            <li>Turned customer feedback from different platforms into actions that raised service quality scores by <b class="n">25%</b>.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="entry" id="kreatio">
+        <p class="when">Nov 2020 – Jun 2022</p>
+        <div class="what">
+          <h3>Data Analyst, Marketing and Growth Analytics, KREATIO Software</h3>
+          <p class="where">Bengaluru, India</p>
+          <p>I started as an intern in November 2020, supporting marketing and business development analysis, including SEO. I moved into the full-time role after 6 months.</p>
+          <ul>
+            <li>Looked at marketing performance and customer behavior data to find what was working and where to grow. My recommendations supported the company's <b class="n">30%</b> revenue growth.</li>
+            <li>Built Tableau and Power BI dashboards and reports with the product, sales and operations teams to help leadership decide where to put resources.</li>
+          </ul>
+        </div>
+      </article>
+
+      <div class="toolkit">
+        <h3>What I work with</h3>
+        <dl>
+          <div><dt>Main tools</dt><dd>SQL, Python (pandas), Tableau, Power BI, Excel</dd></div>
+          <div><dt>Also</dt><dd>MySQL, SAP, Oracle, Git and GitHub, scikit-learn, LightGBM</dd></div>
+          <div><dt>Methods</dt><dd>KPI tracking, funnel analysis, Pareto analysis, regression, causal inference, cross-validation</dd></div>
+          <div><dt>AI tools</dt><dd>Claude Code, GitHub Copilot and Cursor, to build and check analyses faster</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section id="projects" class="section wrap">
+      <h2 class="key key-proj">Projects</h2>
+
+      <article class="feature">
+        <a class="shot" href="https://github.com/PrahladNarayanBhardwaj/room_occupancy_detection" rel="noopener" target="_blank">
+          <img src="images/projects/occupancy-lodo.webp" width="1200" height="586" loading="lazy" alt="Bar chart comparing the F1 score and false-alarm rate of each model when every day is held out in turn" />
         </a>
-
-        <a class="project-row reveal" href="https://github.com/PrahladNarayanBhardwaj/predictive-analytics-r-business-cases" target="_blank">
-          <div class="project-info">
-            <div class="project-num mono">02</div>
-            <div class="project-text">
-              <h3>Predictive Analytics — Business Cases</h3>
-              <p>Credit card approval modeling across 19,785 records. K-fold cross validation comparing Linear Regression, Ridge, and MARS models. Facebook ad ROI & pharmaceutical detailing analysis.</p>
-              <div class="project-tags-row">
-                <span>Python</span><span>scikit-learn</span><span>K-Fold CV</span>
-              </div>
-            </div>
-            <div class="project-arrow">→</div>
-          </div>
-          <div class="project-img-wrap">
-            <img src="https://raw.githubusercontent.com/PrahladNarayanBhardwaj/predictive-analytics-r-business-cases/main/assets/model_comparison_rmse.png" alt="Model Comparison RMSE" loading="lazy" />
-            <div class="img-overlay">
-              <span>View Project ↗</span>
-            </div>
-          </div>
-        </a>
-
-        <a class="project-row reveal" href="https://github.com/PrahladNarayanBhardwaj/social-media-text-analytics" target="_blank">
-          <div class="project-info">
-            <div class="project-num mono">03</div>
-            <div class="project-text">
-              <h3>Social Media Text Analytics</h3>
-              <p>Full NLP pipeline: web scraping with Scrapy → TF-IDF preprocessing → multi-model text classification. Naive Bayes achieves 88.9% accuracy on pet reviews. Social network graph analysis.</p>
-              <div class="project-tags-row">
-                <span>Python</span><span>NLP</span><span>Scrapy</span><span>NetworkX</span>
-              </div>
-            </div>
-            <div class="project-arrow">→</div>
-          </div>
-          <div class="project-img-wrap">
-            <img src="https://raw.githubusercontent.com/PrahladNarayanBhardwaj/social-media-text-analytics/main/assets/accuracy_per_epoch.png" alt="Model Accuracy per Epoch" loading="lazy" />
-            <div class="img-overlay">
-              <span>View Project ↗</span>
-            </div>
-          </div>
-        </a>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- EXPERIENCE -->
-  <section id="experience">
-    <div class="container">
-      <div class="section-head reveal">
-        <p class="label">Experience</p>
-        <h2>Where I've worked</h2>
-      </div>
-      <div class="exp-list">
-        <div class="exp-row reveal">
-          <div class="exp-left">
-            <span class="mono exp-year">2022 – 2024</span>
-          </div>
-          <div class="exp-right">
-            <div class="exp-header">
-              <h3>Airport Operations & Customer Service</h3>
-              <span class="exp-company">IndiGo Airlines</span>
-            </div>
-            <ul>
-              <li>Deployed forecasting models improving service quality by <strong>25%</strong></li>
-              <li>Streamlined cross-functional workflows, cutting delay costs by <strong>2%</strong></li>
-              <li>Built interactive SQL dashboards used directly by senior leadership</li>
-            </ul>
-          </div>
+        <div class="feature-text">
+          <h3>Room occupancy estimation</h3>
+          <p>Can a room's sensors (temperature, light, sound, CO2 and motion) tell whether a meeting room is really in use, without cameras? I built models on the public UCI Room Occupancy Estimation dataset, then stress-tested my own work and wrote it up as a paper.</p>
+          <ul>
+            <li>My best model, LightGBM, reached an F1 score of <b class="n">0.974</b> with a <b class="n">0.9%</b> false-alarm rate when each day was held out in turn.</li>
+            <li>Head-count accuracy looked like <b class="n">99.8%</b> with a random split but was <b class="n">86%</b> on days the model had never seen, so I tested by day.</li>
+          </ul>
+          <p class="tools">Python, scikit-learn, LightGBM</p>
+          <p class="proj-links">
+            <a class="link" href="https://github.com/PrahladNarayanBhardwaj/room_occupancy_detection" rel="noopener" target="_blank">Code on GitHub</a>
+            <a class="link" href="https://github.com/PrahladNarayanBhardwaj/room_occupancy_detection/blob/main/paper/Room_Occupancy_Paper.pdf" rel="noopener" target="_blank">Read the paper</a>
+          </p>
         </div>
-        <div class="exp-divider"></div>
-        <div class="exp-row reveal">
-          <div class="exp-left">
-            <span class="mono exp-year">2021 – 2022</span>
-          </div>
-          <div class="exp-right">
-            <div class="exp-header">
-              <h3>Business Development Analyst</h3>
-              <span class="exp-company">KREATIO Software Pvt Ltd</span>
-            </div>
-            <ul>
-              <li>Led data-driven resource allocation driving a <strong>30% revenue increase</strong></li>
-              <li>Boosted lead conversion by <strong>30%</strong> through pipeline analysis</li>
-              <li>Simplified reporting dashboards improving cross-team decision speed</li>
-            </ul>
-          </div>
+      </article>
+
+      <div class="minor">
+        <article class="proj">
+          <a class="shot" href="https://github.com/PrahladNarayanBhardwaj/customer-revenue-analytics-mysql-tableau" rel="noopener" target="_blank">
+            <img src="images/projects/revenue-dashboard.webp" width="900" height="636" loading="lazy" alt="Tableau dashboard with revenue by film genre, a world revenue map, demand trends and top customer payments" />
+          </a>
+          <h3>Customer and revenue analytics</h3>
+          <p>SQL analysis and Tableau dashboards on the Sakila DVD rental database, with more than 16,000 customers across 2 stores. A small VIP group of about <b class="n">15%</b> of customers brings in a large share of revenue, and rentals peak between 6 and 9 PM.</p>
+          <p class="tools">MySQL, Tableau. Course project at Simon.</p>
+          <a class="link" href="https://github.com/PrahladNarayanBhardwaj/customer-revenue-analytics-mysql-tableau" rel="noopener" target="_blank">Code on GitHub</a>
+        </article>
+
+        <article class="proj">
+          <a class="shot" href="https://github.com/PrahladNarayanBhardwaj/predictive-analytics-business-cases" rel="noopener" target="_blank">
+            <img src="images/projects/credit-model-rmse.webp" width="900" height="404" loading="lazy" alt="Bar chart of cross-validated error for each credit approval model" />
+          </a>
+          <h3>Predictive analytics business cases</h3>
+          <p>Four business cases in Python. For credit card approval on 19,785 applications, I left out a spending variable that leaks the answer. A degree-2 polynomial model then had the lowest 5-fold cross-validated RMSE (<b class="n">0.341</b>).</p>
+          <p class="tools">Python, scikit-learn, pandas. Course project at Simon.</p>
+          <a class="link" href="https://github.com/PrahladNarayanBhardwaj/predictive-analytics-business-cases" rel="noopener" target="_blank">Code on GitHub</a>
+        </article>
+
+        <article class="proj">
+          <a class="shot" href="https://github.com/PrahladNarayanBhardwaj/social-media-text-analytics" rel="noopener" target="_blank">
+            <img src="images/projects/text-model-metrics.webp" width="900" height="444" loading="lazy" alt="Bar chart comparing accuracy of four text classifiers" />
+          </a>
+          <h3>Social media text analytics</h3>
+          <p>Scraped quotes with Scrapy, built a TF-IDF pipeline on 1,000 reviews and compared four classifiers. Naive Bayes did best, with <b class="n">88.9%</b> accuracy.</p>
+          <p class="tools">Python, Scrapy, NLTK, scikit-learn, NetworkX. Course project at Simon.</p>
+          <a class="link" href="https://github.com/PrahladNarayanBhardwaj/social-media-text-analytics" rel="noopener" target="_blank">Code on GitHub</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="education" class="section wrap">
+      <h2 class="key key-study">Education</h2>
+      <article class="entry">
+        <p class="when">Jul 2024 – Dec 2025</p>
+        <div class="what">
+          <h3>MS in Business Analytics, Simon Business School</h3>
+          <p class="where">University of Rochester, Rochester, NY. GPA 3.6.</p>
+          <p>Vice President and MS Representative of the Equity, Diversity and Inclusion Coalition, Nov 2024 to May 2025.</p>
         </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- EDUCATION -->
-  <section id="education">
-    <div class="container">
-      <div class="section-head reveal">
-        <p class="label">Education</p>
-        <h2>Where I've studied</h2>
-      </div>
-      <div class="exp-list">
-        <div class="exp-row reveal">
-          <div class="exp-left">
-            <span class="mono exp-year">2024 – 2025</span>
-          </div>
-          <div class="exp-right">
-            <div class="exp-header">
-              <h3>MS Business Analytics</h3>
-              <span class="exp-company">Simon Business School, University of Rochester</span>
-            </div>
-            <ul>
-              <li>STEM-certified program · Rochester, New York</li>
-              <li>Advanced Analytics · Supply Chain · Process Improvement · Business Strategy</li>
-            </ul>
-          </div>
+      </article>
+      <article class="entry">
+        <p class="when">Aug 2018 – Jul 2021</p>
+        <div class="what">
+          <h3>Bachelor of Business Administration, University of Kerala</h3>
+          <p class="where">Kerala, India</p>
         </div>
-      </div>
-    </div>
-  </section>
+      </article>
+    </section>
 
-  <!-- CTA / CONTACT -->
-  <section id="contact">
-    <div class="contact-inner">
-      <div class="contact-glow"></div>
-      <p class="label reveal">Contact</p>
-      <h2 class="contact-headline reveal">
-        Let's work<br/><span class="title-outline">together.</span>
-      </h2>
-      <p class="contact-sub reveal">Open to full-time roles, internships, and collaborative projects in data analytics, business intelligence, and machine learning.</p>
-      <a href="mailto:prahlad.narayan77@gmail.com" class="btn-primary btn-large reveal">Say hello →</a>
-      <div class="contact-links reveal">
-        <a href="mailto:prahlad.narayan77@gmail.com">prahlad.narayan77@gmail.com</a>
-        <span>·</span>
-        <a href="https://www.linkedin.com/in/prahladn/" target="_blank">LinkedIn</a>
-        <span>·</span>
-        <a href="https://github.com/PrahladNarayanBhardwaj" target="_blank">GitHub</a>
+    <section id="contact" class="section wrap contact">
+      <h2>Get in touch</h2>
+      <p>I'm looking for data analyst, product analyst and BI analyst roles. I'm also interested in research assistant work with professors who study digital platforms, AI and how people use it, marketing analytics, or data for social good.</p>
+      <p>I live in Pittsburgh and I'm open to moving anywhere in the US.</p>
+      <div class="actions">
+        <a class="btn" href="mailto:prahlad.narayan77@gmail.com">Email me</a>
+        <a class="link" href="https://www.linkedin.com/in/prahladn/" rel="noopener" target="_blank">LinkedIn</a>
+        <a class="link" href="https://github.com/PrahladNarayanBhardwaj" rel="noopener" target="_blank">GitHub</a>
       </div>
-    </div>
-  </section>
+      <p class="email-plain">prahlad.narayan77@gmail.com</p>
+    </section>
+  </main>
 
-  <!-- FOOTER -->
-  <footer>
-    <div class="footer-inner">
-      <span class="mono footer-copy">© 2025 Prahlad Narayan Bhardwaj</span>
-      <span class="mono footer-time" id="footer-time"></span>
-      <div class="footer-links">
-        <a href="https://www.linkedin.com/in/prahladn/" target="_blank">LinkedIn</a>
-        <a href="https://github.com/PrahladNarayanBhardwaj" target="_blank">GitHub</a>
-        <a href="mailto:prahlad.narayan77@gmail.com">Email</a>
-      </div>
+  <footer class="site-foot">
+    <div class="wrap foot-row">
+      <span>© 2026 Prahlad Narayan Bhardwaj</span>
+      <span>Updated December 2026</span>
     </div>
   </footer>
 
   <script>
-  /* =============================================
-     NAV
-  ============================================= */
-  const nav = document.getElementById('nav');
-  window.addEventListener('scroll', () => nav.classList.toggle('scrolled', scrollY > 60));
-
-  const burger = document.getElementById('burger');
-  const mob = document.getElementById('nav-mobile');
-  burger.addEventListener('click', () => { mob.classList.toggle('open'); burger.classList.toggle('open'); });
-  mob.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { mob.classList.remove('open'); burger.classList.remove('open'); }));
-
-  /* =============================================
-     REVEAL ON SCROLL
-  ============================================= */
-  const revealEls = document.querySelectorAll('.reveal');
-  const revealObs = new IntersectionObserver((entries) => {
-    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); revealObs.unobserve(e.target); } });
-  }, { threshold: 0.12 });
-  revealEls.forEach(el => revealObs.observe(el));
-
-  /* =============================================
-     COUNTER ANIMATION
-  ============================================= */
-  function animateCounter(el) {
-    const target = parseInt(el.dataset.target);
-    const duration = 1600;
-    const step = target / (duration / 16);
-    let current = 0;
-    const tick = () => {
-      current = Math.min(current + step, target);
-      el.textContent = Math.floor(current).toLocaleString();
-      if (current < target) requestAnimationFrame(tick);
-    };
-    tick();
-  }
-  const statObs = new IntersectionObserver((entries) => {
-    entries.forEach(e => { if (e.isIntersecting) { animateCounter(e.target); statObs.unobserve(e.target); } });
-  }, { threshold: 0.5 });
-  document.querySelectorAll('.stat-num').forEach(el => statObs.observe(el));
-
-  /* =============================================
-     FOOTER TIME
-  ============================================= */
-  function updateTime() {
-    const now = new Date();
-    const opts = { hour: '2-digit', minute: '2-digit', hour12: true, timeZone: 'America/New_York' };
-    document.getElementById('footer-time').textContent = now.toLocaleTimeString('en-US', opts) + ' EST';
-  }
-  updateTime();
-  setInterval(updateTime, 10000);
-
-  /* =============================================
-     SCATTER / BLOW-AWAY HERO ANIMATION
-  ============================================= */
-  (function () {
-    const hero   = document.getElementById('hero');
-    const canvas = document.getElementById('scatter-canvas');
-    const ctx    = canvas.getContext('2d');
-    if (!hero || !canvas) return;
-
-    /* Each hero element: how far it flies when progress = 1 */
-    const TARGETS = [
-      { sel: '.hero-badge',   tx: -320, ty: -160, rot: -24, sc: 0.25 },
-      { sel: '.hero-title',   tx:  -50, ty: -260, rot:  -8, sc: 0.08 },
-      { sel: '.hero-bio',     tx: -260, ty:  150, rot:  16, sc: 0.18 },
-      { sel: '.hero-actions', tx:  -90, ty:  320, rot: -20, sc: 0.18 },
-      { sel: '.hero-socials', tx: -400, ty:  250, rot:  30, sc: 0.25 },
-      { sel: '.photo-wrap',   tx:  400, ty: -200, rot:  26, sc: 0.18 },
-      { sel: '.hero-ticker',  tx:  280, ty:  360, rot: -16, sc: 0.18 },
-      { sel: '#scroll-cue',   tx:    0, ty:  360, rot:   0, sc: 0.10 },
-    ];
-
-    const items = TARGETS.map(t => ({ ...t, el: hero.querySelector(t.sel) })).filter(t => t.el);
-
-    /* Prepare elements — no transitions, GPU layer */
-    items.forEach(({ el }) => {
-      el.style.willChange  = 'transform, opacity';
-      el.style.transition  = 'none';
-    });
-
-    /* ── Canvas ─────────────────────────────── */
-    function resizeCanvas() {
-      canvas.width  = hero.offsetWidth;
-      canvas.height = hero.offsetHeight;
-    }
-    resizeCanvas();
-    window.addEventListener('resize', resizeCanvas, { passive: true });
-
-    /* ── Particles ──────────────────────────── */
-    const PALETTE = ['#7CFFD4', '#A78BFA', '#ffffff', '#5eead4', '#c4b5fd'];
-    const pool = [];
-    let poolActive = false;
-
-    function spawnBurst(count) {
-      const cx = canvas.width  * 0.45;
-      const cy = canvas.height * 0.45;
-      for (let i = 0; i < count; i++) {
-        const angle = Math.random() * Math.PI * 2;
-        const speed = 1.5 + Math.random() * 5;
-        pool.push({
-          x:  cx + (Math.random() - 0.5) * canvas.width  * 0.75,
-          y:  cy + (Math.random() - 0.5) * canvas.height * 0.5,
-          vx: Math.cos(angle) * speed,
-          vy: Math.sin(angle) * speed - 1.5,
-          r:  1.2 + Math.random() * 2.8,
-          a:  0.85 + Math.random() * 0.15,
-          da: 0.010 + Math.random() * 0.018,
-          col: PALETTE[Math.floor(Math.random() * PALETTE.length)]
-        });
-      }
-      poolActive = true;
-    }
-
-    function tickParticles() {
-      ctx.clearRect(0, 0, canvas.width, canvas.height);
-      if (!poolActive) return;
-      let alive = false;
-      for (let i = pool.length - 1; i >= 0; i--) {
-        const p = pool[i];
-        p.x += p.vx;  p.y += p.vy;  p.vy += 0.09;  p.a -= p.da;
-        if (p.a <= 0) { pool.splice(i, 1); continue; }
-        alive = true;
-        ctx.globalAlpha = p.a;
-        ctx.fillStyle   = p.col;
-        ctx.shadowColor = p.col;
-        ctx.shadowBlur  = 7;
-        ctx.beginPath();
-        ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
-        ctx.fill();
-      }
-      ctx.globalAlpha = 1;
-      ctx.shadowBlur  = 0;
-      if (!alive) poolActive = false;
-    }
-
-    /* ── Scatter logic ──────────────────────── */
-    let prog   = 0;      // lerped progress 0→1
-    let tgt    = 0;      // target from scroll
-    let rafId  = null;
-    let lastBurst = -999;
-
-    function applyProgress(p) {
-      items.forEach(({ el, tx, ty, rot, sc }) => {
-        el.style.transform = `translate(${tx * p}px,${ty * p}px) rotate(${rot * p}deg) scale(${1 + (sc - 1) * p})`;
-        el.style.opacity   = String(Math.max(0, 1 - p * 1.35));
-        el.style.pointerEvents = p > 0.08 ? 'none' : '';
-      });
-    }
-
-    function loop() {
-      prog += (tgt - prog) * 0.075;
-
-      /* Particle burst when scatter crosses threshold */
-      const now = performance.now();
-      if (tgt > 0.08 && prog > 0.06 && now - lastBurst > 700) {
-        spawnBurst(Math.round(50 + tgt * 60));
-        lastBurst = now;
-      }
-
-      applyProgress(prog);
-      tickParticles();
-
-      const done = Math.abs(prog - tgt) < 0.0005 && !poolActive;
-      if (done) { prog = tgt; applyProgress(prog); rafId = null; }
-      else       rafId = requestAnimationFrame(loop);
-    }
-
-    function kick() { if (!rafId) rafId = requestAnimationFrame(loop); }
-
-    /* ── Scroll driver ──────────────────────── */
-    window.addEventListener('scroll', function () {
-      tgt = Math.min(Math.max(window.scrollY / (hero.offsetHeight * 0.6), 0), 1);
-      kick();
-    }, { passive: true });
-
-    /* Init — render clean state */
-    applyProgress(0);
-    ctx.clearRect(0, 0, canvas.width, canvas.height);
-  })();
+    // On narrow screens the timeline scrolls sideways; start at the most recent years.
+    var chart = document.querySelector('.chart-scroll');
+    if (chart && chart.scrollWidth > chart.clientWidth) chart.scrollLeft = chart.scrollWidth;
   </script>
 </body>
 </html>
